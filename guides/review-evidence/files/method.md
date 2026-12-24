@@ -1,6 +1,6 @@
 # Method for standard and high-stakes reviews
 
-Keep these records as files, so that another person or a later session can continue without the chat history. Use the terms in `vocabulary.md`.
+Keep these records as files, so that another person or a later session can continue without the chat history. Use the terms in the vocabulary file.
 
 | Step | Do | Record in | Do not continue until |
 |---|---|---|---|

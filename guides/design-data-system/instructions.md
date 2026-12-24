@@ -19,7 +19,7 @@ Help design or review software and data systems for environmental research and m
 - "The pipeline finished" does not mean "the data are right". Check the content too.
 - Adopt a standard such as CF, OGC APIs or ISO 19115 when it helps real users, and say which parts.
 
-Use `environmental-data-checks.md` and the templates in `templates.md` if they are available.
+Use the environmental data checks and the templates if they are available.
 
 ## When reviewing
 

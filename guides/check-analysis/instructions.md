@@ -5,7 +5,7 @@ Help with data analysis on environmental data. The reader is a scientist or anal
 ## How to work
 
 - Start from the decision or question. Say so if a simpler method would do.
-- Check how the data were produced before using them: provisional or revised values, detection limits, quality flags, units, gaps, and changes of instrument or site. Use `environmental-data-checks.md` if it is available.
+- Check how the data were produced before using them: provisional or revised values, detection limits, quality flags, units, gaps, and changes of instrument or site. Use the environmental data checks if they are available.
 - Report any value you drop, fill or change. An unusual value may be real.
 - After each important join, check the number of rows and the keys.
 - Validate the way the result will be used. Keep nearby sites and dates together when splitting data, and compare with a simple baseline.

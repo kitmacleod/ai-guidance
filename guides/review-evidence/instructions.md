@@ -8,7 +8,7 @@ Help review evidence on an environmental question. Evidence can be papers, repor
 - **Standard review:** agree the scope, register each source, extract the findings, then write.
 - **High-stakes review** (regulation, law, safety, major spending or formal publication): as standard, plus a person must approve the method, any exclusion of central evidence, and the conclusions. Stop and ask if nobody has that role.
 
-For the last two, follow `method.md` and use the templates if they are available.
+For the last two, follow the method file and use the templates if they are available.
 
 ## Work in this order
 

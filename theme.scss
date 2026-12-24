@@ -59,9 +59,11 @@ pre.markdown code, pre.markdown {
   color: $ink;
   span { color: inherit; font-weight: inherit; }
 }
+pre.markdown { padding-right: 2.6rem !important; } // keep text clear of the copy button
 pre.instructions { max-height: 26rem; overflow-y: auto; }
 
-blockquote { color: $ink; border-left-color: $water; }
+blockquote.blockquote, blockquote.blockquote p { color: $ink; }
+blockquote.blockquote { border-left-color: $water; }
 
 // Home page
 body:has(.gauge) #title-block-header .description { display: none; } // the lede says it
