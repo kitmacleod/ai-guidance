@@ -1,30 +1,17 @@
 /*-- scss:defaults --*/
-// Colours come from a river staff gauge: black marks and yellow board, over deep water.
-$ink: #16262b;
-$water: #0f5c73;
-$water-deep: #0a3c4c;
-$board: #f5c518;
-$mist: #eaf1f2;
-
-$body-color: $ink;
-$link-color: $water;
-$primary: $water;
-$navbar-bg: #ffffff;
-$navbar-fg: $ink;
-$navbar-hl: $water;
+// Colours are in theme-light.scss and theme-dark.scss.
 $font-family-sans-serif: "Atkinson Hyperlegible Next", "Segoe UI", sans-serif;
 $headings-font-weight: 700;
-$headings-color: $water-deep;
 $font-size-root: 18px;
 $h1-font-size: 2.1rem;
 $h2-font-size: 1.45rem;
 $h3-font-size: 1.12rem;
-$code-block-bg: $mist;
-$code-color: $water-deep;
 
 /*-- scss:rules --*/
 
-.navbar { border-bottom: 1px solid #cfdcdf; }
+html { color-scheme: $scheme; } // page scroll bars and form controls
+
+.navbar { border-bottom: 1px solid $line; }
 .navbar-brand { font-weight: 700; }
 h2 { border-bottom: 0; margin-top: 2.4rem; }
 main p, main li { max-width: 68ch; }
@@ -37,7 +24,7 @@ a:focus-visible, button:focus-visible {
 }
 
 .status {
-  background: lighten($board, 38%);
+  background: $status-bg;
   padding: 0.6rem 0.9rem;
   margin-bottom: 1.5rem;
   p { margin: 0; }
@@ -45,12 +32,12 @@ a:focus-visible, button:focus-visible {
 
 .downloads p { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .downloads a {
-  background: $water;
-  color: #ffffff;
+  background: $button-bg;
+  color: $button-text;
   padding: 0.4rem 0.9rem;
   border-radius: 3px;
   text-decoration: none;
-  &:hover { background: $water-deep; }
+  &:hover { background: $button-hover; }
 }
 
 // Prompts and instructions are prose to copy, so set them as prose.
@@ -71,20 +58,20 @@ pre.instructions {
   // Shadow at the bottom edge while there is more to read, for phones that ignore scroll bar styles.
   background:
     linear-gradient(rgba($mist, 0), $mist 70%) bottom / 100% 3rem no-repeat local,
-    linear-gradient(rgba($water-deep, 0), rgba($water-deep, 0.28)) bottom / 100% 1.1rem no-repeat scroll,
+    linear-gradient(rgba($shadow, 0), rgba($shadow, $shadow-strength)) bottom / 100% 1.1rem no-repeat scroll,
     $mist !important;
   &::-webkit-scrollbar { width: 14px; }
-  &::-webkit-scrollbar-track { background: #cfdcdf; }
+  &::-webkit-scrollbar-track { background: $line; }
   &::-webkit-scrollbar-thumb {
     background: $water;
-    border: 2px solid #cfdcdf;
+    border: 2px solid $line;
     border-radius: 7px;
   }
 }
 // Keep the copy button clear of the scroll bar.
 .code-copy-outer-scaffold:has(pre.instructions) > .code-copy-button { right: 18px; }
 @supports not selector(::-webkit-scrollbar) {
-  pre.instructions { scrollbar-color: $water #cfdcdf; }
+  pre.instructions { scrollbar-color: $water $line; }
 }
 @media print {
   pre.instructions { max-height: none; overflow: visible !important; }
@@ -107,8 +94,8 @@ body:has(.gauge) #title-block-header .description { display: none; } // the lede
     inset: 0 auto 0 0;
     width: 2.6rem;
     background:
-      repeating-linear-gradient(to bottom, $ink 0 0.55rem, transparent 0.55rem 1.1rem) right / 55% 100% no-repeat,
-      linear-gradient($ink, $ink) left / 0.3rem 100% no-repeat,
+      repeating-linear-gradient(to bottom, $gauge-mark 0 0.55rem, transparent 0.55rem 1.1rem) right / 55% 100% no-repeat,
+      linear-gradient($gauge-mark, $gauge-mark) left / 0.3rem 100% no-repeat,
       $board;
   }
 }

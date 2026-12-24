@@ -48,7 +48,10 @@ website:
 lang: en-GB
 format:
   html:
-    theme: [cosmo, theme.scss]
+    theme:
+      light: [cosmo, theme-light.scss, theme.scss]
+      dark: [cosmo, theme-dark.scss, theme.scss]
+    respect-user-color-scheme: true
     css: fonts/fonts.css
     include-in-header: shared/analytics.html
     toc: true

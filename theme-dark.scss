@@ -1,0 +1,47 @@
+/*-- scss:defaults --*/
+// The same staff gauge at night. Names match theme-light.scss, so change both together.
+$paper: #0e1b20;
+$ink: #dfe9eb;
+$water: #7cc7dc;
+$water-deep: #b5e0ec;
+$board: #e0b41a;
+$gauge-mark: #0e1b20;
+$mist: #18292f;
+$line: #34494f;
+$status-bg: #3a3215;
+$button-bg: #7cc7dc;
+$button-text: #0e1b20;
+$button-hover: #b5e0ec;
+$shadow: #000000;
+$shadow-strength: 0.6;
+$scheme: dark;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $water;
+$primary: $button-bg;
+$headings-color: $water-deep;
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $water;
+$code-block-bg: $mist;
+$code-color: $water-deep;
+$footer-bg: $paper;
+$footer-fg: $ink;
+$dropdown-bg: $mist;
+$dropdown-link-color: $ink;
+$dropdown-link-hover-bg: $line;
+$dropdown-link-hover-color: $ink;
+$input-bg: $mist;
+$input-color: $ink;
+$input-border-color: $line;
+$table-color: $ink;
+$table-border-color: $line;
+
+/*-- scss:rules --*/
+
+// Browsers leave out backgrounds when printing, so pale text would vanish on paper.
+@media print {
+  :root:root { color-scheme: light; background: #ffffff !important; }
+  :root:root body, :root:root body * { color: #16262b !important; background: transparent !important; }
+}

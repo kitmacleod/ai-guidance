@@ -24,6 +24,7 @@ New to this? Read [how to set up a guide](setup.qmd).
 - [`CHANGELOG.md`](CHANGELOG.md): the shared history of every guide, back to the first drafts in the original repositories. The website's Changes page shows the same file.
 - `shared/`: rules and checks used by several guides.
 - `shared/analytics.html`: visitor statistics (GoatCounter).
+- `theme-light.scss` and `theme-dark.scss`: the colours for each mode. `theme.scss` holds everything else about how the site looks.
 - `scripts/build_downloads.py`: makes the Word, text and skill downloads, and stops the build if a guide passes 8,000 characters, its ground rules drift from the shared copy, or its version has no changelog entry.
 
 ## Change a guide

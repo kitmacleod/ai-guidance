@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+// Colours come from a river staff gauge: black marks and yellow board, over deep water.
+$paper: #ffffff;
+$ink: #16262b;
+$water: #0f5c73;
+$water-deep: #0a3c4c;
+$board: #f5c518;
+$gauge-mark: #16262b;
+$mist: #eaf1f2;
+$line: #cfdcdf;
+$status-bg: #fdf0c1;
+$button-bg: #0f5c73;
+$button-text: #ffffff;
+$button-hover: #0a3c4c;
+$shadow: #0a3c4c;
+$shadow-strength: 0.28;
+$scheme: light;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $water;
+$primary: $button-bg;
+$headings-color: $water-deep;
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $water;
+$code-block-bg: $mist;
+$code-color: $water-deep;

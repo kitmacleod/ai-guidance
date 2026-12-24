@@ -25,6 +25,7 @@ The guides began as six separate repositories, written with Microsoft 365 Copilo
 - Moved rules and environmental checks used by several guides into shared files.
 - Added visitor statistics, with a notice and an opt-out.
 - Added a visible scroll bar to the instruction boxes, which looked cut off without one.
+- Added dark mode. The site follows your device's setting, and a switch in the menu bar changes it.
 - Merged the seven guide changelogs and the six original ones into this file.
 
 <a id="edit-a-report-0.1.0"></a>
