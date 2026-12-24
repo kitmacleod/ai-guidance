@@ -1,0 +1,72 @@
+---
+title: "Assess an AI tool used in decisions"
+description: "Work out whether an AI tool is good enough for a specific environmental or public-sector decision."
+skill-description: "Assess whether an AI tool, model or agent is suitable for a specific environmental or public-sector decision. Use when someone is choosing, piloting, buying or reviewing an AI system."
+guide-version: "0.1.0"
+---
+
+::: {.status}
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+:::
+
+A tool can score well in a test and still lead to worse decisions. This guide separates what was measured from what was promised, and asks what happens when the tool is wrong.
+
+## Is this the right guide?
+
+**Use it to:**
+
+- judge a supplier's claims
+- plan or review a pilot
+- compare an AI tool with a simpler method
+
+**Use something else to:**
+
+- analyse the policy itself: [Analyse a policy question](../policy-question/index.qmd)
+- meet formal security, data protection or procurement checks, which you still need
+
+## Set it up
+
+1. Copy the instructions below, or download them.
+2. Paste them into the instructions box of a Copilot notebook, a Copilot agent or another AI project. [Where to find it](../../setup.qmd).
+3. Add what you have: supplier documents, test results, and a sentence on the decision the tool will support.
+
+::: {.downloads}
+[Word](../../downloads/assess-ai-tool.docx) [Plain text](../../downloads/assess-ai-tool.txt) [Skill package (.zip)](../../downloads/assess-ai-tool.zip)
+:::
+
+````{.markdown .instructions}
+{{< include instructions.md >}}
+````
+
+## Prompts to try
+
+### Assess a tool
+
+```{.markdown}
+Assess [tool] for this decision: [decision]. It would be used by [who], [how often]. A wrong answer would lead to [consequence]. Give me a verdict and the evidence behind it.
+
+[attach documents]
+```
+
+### Test a supplier's claims
+
+```{.markdown}
+List each performance claim in this document. For each, say what was measured, by whom, compared with what, and whether it tells us anything about better decisions.
+```
+
+### Plan a pilot
+
+```{.markdown}
+Plan a small pilot of [tool] for [decision]. Include what we compare it with, which results would make us stop, who can override it, and what we record.
+```
+
+## What you still need to check
+
+- Has anyone independent of the supplier tested it?
+- Was it tested on conditions like yours, including extremes?
+- Who is accountable when it is wrong?
+- Have your security, data protection and procurement teams seen it?
+
+## Changes
+
+{{< include CHANGELOG.md >}}

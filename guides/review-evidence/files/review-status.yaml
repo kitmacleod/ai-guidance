@@ -1,0 +1,25 @@
+review_id: unknown
+title: unknown
+guide_version: 0.1.0
+review_depth: unknown
+current_step: frame
+product_class: protocol
+evidence_completeness: unknown
+verification_status: not-checked
+evidence_objects_registered: 0
+evidence_objects_accessed: 0
+access_depth_counts:
+  full-content-reviewed: 0
+  substantive-part-reviewed: 0
+  retrieved-extracts-only: 0
+  snippet-only: 0
+  abstract-or-summary-only: 0
+  metadata-only: 0
+  inaccessible: 0
+  access-depth-unknown: 0
+known_retrieval_limits: []
+open_human_actions: []
+next_step: frame
+ai_system: unknown
+last_updated: not-recorded
+last_updated_source: unknown

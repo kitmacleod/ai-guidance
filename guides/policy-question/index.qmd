@@ -1,0 +1,78 @@
+---
+title: "Analyse a policy question"
+description: "Use AI to weigh evidence and options for environmental policy in the UK and Europe."
+skill-description: "Analyse environmental and public policy questions for the UK and Europe, with evidence, options and trade-offs. Use when someone needs policy analysis, an options appraisal or a briefing."
+guide-version: "0.1.0"
+---
+
+::: {.status}
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+:::
+
+This guide keeps policy analysis honest about jurisdiction, evidence and judgement. It asks the AI to open original sources, look for failures as well as successes, and label recommendations as judgement.
+
+## Is this the right guide?
+
+**Use it to:**
+
+- brief a colleague or decision-maker on a policy question
+- compare options and trade-offs
+- find out what evaluations show, including failures
+
+**Use something else to:**
+
+- build a full record of sources and claims: [Review evidence](../review-evidence/index.qmd)
+- judge an AI system: [Assess an AI tool](../assess-ai-tool/index.qmd)
+- get legal advice
+
+## Set it up
+
+1. Copy the instructions below, or download them.
+2. Paste them into the instructions box of a Copilot notebook, a Copilot agent or another AI project. [Where to find it](../../setup.qmd).
+3. Turn on web search, or add the sources you trust.
+
+::: {.downloads}
+[Word](../../downloads/policy-question.docx) [Plain text](../../downloads/policy-question.txt) [Skill package (.zip)](../../downloads/policy-question.zip)
+:::
+
+````{.markdown .instructions}
+{{< include instructions.md >}}
+````
+
+## Prompts to try
+
+### Brief me on a question
+
+```{.markdown}
+Question: [decision or question]
+For: [who will use it]
+Where: [England, Scotland, Wales, Northern Ireland, EU]
+Period: [dates]
+Outcomes that matter: [list]
+Kind of review: rapid scan
+
+Give me no more than one page, then the sources that matter most and what each one supports.
+```
+
+### Compare options
+
+```{.markdown}
+Compare these options for [goal] in [place]: [options]. Include doing nothing. For each, give the evidence, who gains and loses, the main risk and how confident you are. Then say which you would choose and what would change your mind.
+```
+
+### Look for what did not work
+
+```{.markdown}
+Find evaluations of [policy or measure] that showed weak, mixed or negative results. For each, say what went wrong and whether the same could happen in [place].
+```
+
+## What you still need to check
+
+- Does the evidence come from the right country and the right kind of place?
+- Is each law or duty current, and does it apply to you?
+- Whose views or knowledge are missing?
+- Do you agree with the judgement behind each recommendation?
+
+## Changes
+
+{{< include CHANGELOG.md >}}

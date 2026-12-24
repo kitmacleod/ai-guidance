@@ -1,0 +1,44 @@
+---
+title: "Get better work from AI on evidence, policy and data"
+pagetitle: "AI guidance for evidence, policy and data"
+description: "Seven short guides for using Copilot, Claude or ChatGPT on environmental evidence, policy, data and reports. Copy, paste and go."
+toc: false
+page-layout: full
+---
+
+::: {.lede}
+Seven short guides for colleagues. Each gives you instructions to paste into Copilot or another AI assistant, prompts to try, and the things you still need to check yourself.
+:::
+
+:::: {.gauge}
+
+## What do you need to do?
+
+::: {.jobs}
+[Edit a report I have written](guides/edit-a-report/index.qmd)
+:   Fix weak reasoning and wording, and leave good writing alone.
+
+[Review evidence](guides/review-evidence/index.qmd)
+:   Find out what is known, and see how much the AI really read.
+
+[Analyse a policy question](guides/policy-question/index.qmd)
+:   Weigh evidence and options for the right country and the right people.
+
+[Assess an AI tool](guides/assess-ai-tool/index.qmd)
+:   Decide whether a tool is good enough for a real decision.
+
+[Check a data analysis](guides/check-analysis/index.qmd)
+:   Catch the data problems that would change the conclusion.
+
+[Design or review a data system](guides/design-data-system/index.qmd)
+:   Keep designs simple, owned and usable for years.
+
+[Capture what an experienced colleague knows](guides/share-experience/index.qmd)
+:   Turn eight minutes of conversation into one useful note.
+:::
+
+::::
+
+New to this? [Set up a guide in Copilot](setup.qmd).
+
+These guides are drafts. They have not yet been tested against a plain prompt, so [tell me what works and what doesn't](https://github.com/kitmacleod/ai-guidance/issues).

@@ -1,0 +1,103 @@
+---
+title: "Edit a report I have written"
+description: "Get a careful AI edit of an expert report without losing your meaning or your voice."
+skill-description: "Edit expert-written policy and technical reports with the smallest useful changes. Use when someone asks to edit, review or check a report, section, summary or recommendation they wrote."
+guide-version: "0.1.0"
+---
+
+::: {.status}
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+:::
+
+You wrote the report and you own the argument. This guide makes the AI act as a senior editor: it finds weak reasoning first, changes as little as it can, and leaves good writing alone.
+
+## Is this the right guide?
+
+**Use it to:**
+
+- tighten a section, summary or set of recommendations
+- check that claims match the evidence
+- bring several authors' sections together
+- do a last check before you submit
+
+**Use something else to:**
+
+- find or weigh new evidence: [Review evidence](../review-evidence/index.qmd)
+- write a report from nothing
+
+## Set it up
+
+1. Copy the instructions below, or download them.
+2. Paste them into the instructions box of a Copilot notebook, a Copilot agent or another AI project. [Where to find it](../../setup.qmd).
+3. Fill in the one-page report brief and add it, with the full report if you can.
+
+::: {.downloads}
+[Word](../../downloads/edit-a-report.docx) [Plain text](../../downloads/edit-a-report.txt) [Skill package (.zip)](../../downloads/edit-a-report.zip)
+:::
+
+Report brief: [Word](../../downloads/report-brief.docx)
+
+````{.markdown .instructions}
+{{< include instructions.md >}}
+````
+
+## Prompts to try
+
+### Edit a section
+
+```{.markdown}
+Edit this section. Use the report brief. Change only what makes a real difference to accuracy, clarity or usefulness, and tell me about any problem of substance first.
+
+[paste the section]
+```
+
+### Check claims against evidence
+
+```{.markdown}
+Check only the strength of the claims in this section. List each claim that goes further than the evidence given, say why, and suggest wording that fits. Do not weaken claims that are well supported.
+```
+
+### Bring several authors together
+
+```{.markdown}
+These sections are by different authors. Align terms, abbreviations and level of certainty, and keep each author's expertise and meaning. List any real disagreements separately from differences of style.
+```
+
+### Check the whole report
+
+```{.markdown}
+Read the whole report before you answer. Check that the summary, evidence, recommendations and conclusion agree with each other. List the problems worth fixing, most important first. Do not rewrite anything yet.
+```
+
+### Final check
+
+```{.markdown}
+This goes to [reader] on [date]. List only what must change before then: errors, contradictions, unsupported claims and unclear wording. Keep optional polish in a separate short list.
+```
+
+## Example
+
+This example was written by hand to show the kind of edit to expect. It is not real AI output.
+
+**Before**
+
+> Our robust analysis of four catchments demonstrates that riparian planting is a key solution for water quality, and stakeholders should take action to scale it up across all catchments.
+
+**After**
+
+> Our analysis of four catchments suggests that riparian planting can improve water quality. It does not show whether this holds elsewhere.
+
+**What the editor should say**
+
+- "Demonstrates" and "all catchments" go further than four case studies allow.
+- The recommendation has no owner or action. Who should do what?
+
+## What you still need to check
+
+- Has any claim become stronger or weaker than you intended?
+- Are the numbers, names, quotations and citations unchanged?
+- Does a term that was "tidied up" still mean the same thing to a specialist?
+
+## Changes
+
+{{< include CHANGELOG.md >}}

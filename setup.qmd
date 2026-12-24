@@ -1,0 +1,46 @@
+---
+title: "Set up a guide"
+description: "Where to paste the instructions in Copilot Notebooks, a Copilot agent, or another AI assistant."
+---
+
+Each guide is one set of instructions. Paste it once, and it applies to every chat in that notebook, agent or project.
+
+Use an AI service your organisation has approved for the information you are working with.
+
+## Copilot notebook
+
+Best for one report, review or project.
+
+1. Open your notebook in the Microsoft Copilot app.
+2. Select **More options (...)**, then **Instructions**.
+3. Paste the instructions and select **Save**.
+4. Add your documents as references. Use the Word downloads for templates, because Microsoft does not list Markdown (.md) files as supported.
+
+Anyone you share the notebook with can see and edit the instructions. Microsoft explains more in [custom instructions for notebooks](https://support.microsoft.com/en-us/microsoft-365-copilot/provide-custom-instructions-for-your-microsoft-365-copilot-notebook).
+
+## Copilot agent
+
+Best for something you or your team will use often.
+
+1. In Microsoft 365 Copilot, select **New agent**, then **Skip to configure**.
+2. Paste the instructions into **Instructions**.
+3. Add a name, a short description and two or three prompts from the guide.
+4. Open **Try it** and test it before you share it.
+
+The limit for agent instructions is [8,000 characters](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents). Every guide here is under 3,000. Your organisation may restrict who can make or share agents.
+
+## Skill package
+
+Each guide also comes as a .zip file with the instructions and any templates. AI tools that accept skills load it only when it is needed. Copilot's Agent Builder can [add skills to an agent](https://learn.microsoft.com/en-us/plugins/agent-builder-add-skills). Upload the .zip whole.
+
+## Another AI assistant
+
+Claude, ChatGPT and similar tools have projects with a box for instructions. Paste the instructions there and add your files to the project.
+
+## Just this once
+
+Paste the instructions at the start of a chat, then add your prompt underneath.
+
+## Make it yours
+
+Change anything you like. The most useful thing to add is what the AI can't know: who your readers are, what decision the work supports, and the terms your team has agreed.

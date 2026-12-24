@@ -1,0 +1,35 @@
+---
+title: "Changes"
+description: "What changed in each guide, when and why."
+---
+
+Each guide has its own version number. Guides stay below 1.0 until they have been tested on real work.
+
+## Edit a report
+
+{{< include guides/edit-a-report/CHANGELOG.md >}}
+
+## Review evidence
+
+{{< include guides/review-evidence/CHANGELOG.md >}}
+
+## Analyse a policy question
+
+{{< include guides/policy-question/CHANGELOG.md >}}
+
+## Assess an AI tool
+
+{{< include guides/assess-ai-tool/CHANGELOG.md >}}
+
+## Check a data analysis
+
+{{< include guides/check-analysis/CHANGELOG.md >}}
+
+## Design or review a data system
+
+{{< include guides/design-data-system/CHANGELOG.md >}}
+
+## Capture experience
+
+{{< include guides/share-experience/CHANGELOG.md >}}
+

@@ -1,0 +1,73 @@
+---
+title: "Design or review a data system"
+description: "Use AI to design or review data pipelines, APIs and platforms for environmental research and monitoring."
+skill-description: "Design or review data pipelines, databases, APIs and platforms for environmental research and monitoring. Use when someone asks for an architecture, a data model, a technical review or a decision record."
+guide-version: "0.1.0"
+---
+
+::: {.status}
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+:::
+
+Environmental data systems often outlive the project that built them. This guide keeps the AI on simple designs, clear ownership and data that still make sense in ten years.
+
+## Is this the right guide?
+
+**Use it to:**
+
+- compare designs for a pipeline, database, API or platform
+- review an existing design or codebase
+- write decision records and dataset agreements
+
+**Use something else to:**
+
+- check the statistics or a model: [Check a data analysis](../check-analysis/index.qmd)
+
+## Set it up
+
+1. Copy the instructions below, or download them.
+2. Paste them into the instructions box of a Copilot notebook, a Copilot agent or another AI project. [Where to find it](../../setup.qmd).
+3. Add your project brief, past decisions, and the templates and data checks if you need them.
+
+::: {.downloads}
+[Word](../../downloads/design-data-system.docx) [Plain text](../../downloads/design-data-system.txt) [Skill package (.zip)](../../downloads/design-data-system.zip)
+:::
+
+Templates: [Word](../../downloads/templates.docx). Data checks: [read them](../../data-checks.qmd) or [Word](../../downloads/environmental-data-checks.docx)
+
+````{.markdown .instructions}
+{{< include instructions.md >}}
+````
+
+## Prompts to try
+
+### Compare designs
+
+```{.markdown}
+We need [capability] for [users]. We have [current system], a team of [size and skills] and [limits]. Compare the simplest new design with improving what we have. Recommend one, and draft a decision record.
+```
+
+### Review a design
+
+```{.markdown}
+Review this design. List confirmed problems by severity, with evidence and a fix for each. Pay most attention to data meaning, corrections to published data, and who will run it.
+
+[attach the design]
+```
+
+### Write a dataset agreement
+
+```{.markdown}
+Draft a dataset agreement for [dataset] using the template. Leave a blank and a question for anything I have not told you.
+```
+
+## What you still need to check
+
+- Did the AI invent a requirement, a cost or a performance figure?
+- Does your team have the skills and time to run this?
+- Do the named standards and products still exist, and do they do what it says?
+- Who pays for it after the project ends?
+
+## Changes
+
+{{< include CHANGELOG.md >}}

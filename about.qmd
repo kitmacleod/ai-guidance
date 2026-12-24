@@ -1,0 +1,32 @@
+---
+title: "About these guides"
+description: "Why the guides are short, how they were made, and how to help improve them."
+---
+
+I'm Kit Macleod. I made these guides to help my own work and to learn how to work well with AI. This is a personal project.
+
+## Why they are short
+
+- People read short guides.
+- Shorter instructions use fewer tokens each time the AI runs.
+- Newer models need less telling. They know general good practice, but not your context, your standards or who is accountable.
+
+So each guide keeps only what a good model would not do by itself, and what a person must still decide.
+
+## How they were made
+
+The first versions were written in autumn 2026 with Microsoft 365 Copilot, mostly using GPT 6.2 Sol, and kept in six separate repositories. In December 2026, Claude (Opus 5.6) reviewed them, shortened them and helped build this site. Each guide links to the version it replaces.
+
+## What has been tested
+
+Nothing yet. The plan is to try each guide on three real tasks and compare a plain prompt, the original instructions and the short version. Results will be published on each guide's page, including where the guide made no difference.
+
+## Help improve them
+
+[Open an issue on GitHub](https://github.com/kitmacleod/ai-guidance/issues) with the task, the AI tool and model, what you expected and what you got. Please leave out anything confidential.
+
+## Reuse
+
+You can copy, change and share the guides, including at work and for commercial use, if you give credit. They use the [Creative Commons Attribution 4.0 licence](https://creativecommons.org/licenses/by/4.0/). A credit can be as short as "Adapted from AI guidance by Kit Macleod, CC BY 4.0", with a link.
+
+The typeface is Atkinson Hyperlegible Next, used under the SIL Open Font License.

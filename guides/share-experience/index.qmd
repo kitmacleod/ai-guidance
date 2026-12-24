@@ -1,0 +1,92 @@
+---
+title: "Capture what an experienced colleague knows"
+description: "Turn eight minutes of conversation into one useful note from an experienced colleague."
+skill-description: "Interview an experienced colleague, one question at a time, and write a short knowledge note for them to check. Use when someone wants to share experience, hand over work or answer a question colleagues often ask."
+guide-version: "0.1.0"
+---
+
+::: {.status}
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+:::
+
+Nobody has time to write down everything they know. This guide has the AI interview someone for about eight minutes and write up one useful piece of their experience, for them to correct.
+
+## Is this the right guide?
+
+**Use it to:**
+
+- hand over before a move or retirement
+- answer a question that people keep asking
+- record why something is done the way it is
+
+**Use something else to:**
+
+- document a whole system in one go
+- assess how good someone is at their job
+- record passwords, personal matters or restricted information
+
+## Set it up
+
+1. Copy the instructions below, or download them.
+2. Paste them into the instructions box of a Copilot notebook, a Copilot agent or another AI project. [Where to find it](../../setup.qmd).
+3. Start a chat with one of the prompts below. Dictation works well.
+
+::: {.downloads}
+[Word](../../downloads/share-experience.docx) [Plain text](../../downloads/share-experience.txt) [Skill package (.zip)](../../downloads/share-experience.zip)
+:::
+
+Tests to run before you share an agent with others: [Word](../../downloads/tests.docx)
+
+````{.markdown .instructions}
+{{< include instructions.md >}}
+````
+
+## Prompts to try
+
+### Start a session
+
+```{.markdown}
+Start a short knowledge-sharing session with me.
+```
+
+### Start from a question
+
+```{.markdown}
+A colleague asked me: [question]. Interview me about it and turn my answer into a note.
+```
+
+### Work across fields
+
+```{.markdown}
+Interview me about [topic]. People from different fields work on this, so ask about terms that mean different things to each of us.
+```
+
+## Example
+
+This example is invented.
+
+**AI:** Can you remember a time this happened?
+
+**Colleague:** Last winter we had gaps from maybe twenty stations. People assumed our import had broken.
+
+**AI:** What made you think it hadn't?
+
+**Colleague:** They all came from the same supplier. When our import fails, it usually fails by file format, not by supplier.
+
+**The note it leads to**
+
+> **What experience teaches:** Before treating missing stations as separate faults, look for what they have in common.
+>
+> **What to do, and why:** Check whether the stations share a supplier, then whether the files arrived. Only then look at the import. This avoids debugging an import that received nothing.
+>
+> **Source:** Invented example. Draft, not yet checked by contributor.
+
+## What you still need to check
+
+- The contributor should read and correct the note before anyone else sees it.
+- Agree where the note will be kept and who can see it.
+- Put a date on it, because practical knowledge goes out of date.
+
+## Changes
+
+{{< include CHANGELOG.md >}}

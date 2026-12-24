@@ -1,0 +1,92 @@
+/*-- scss:defaults --*/
+// Colours come from a river staff gauge: black marks and yellow board, over deep water.
+$ink: #16262b;
+$water: #0f5c73;
+$water-deep: #0a3c4c;
+$board: #f5c518;
+$mist: #eaf1f2;
+
+$body-color: $ink;
+$link-color: $water;
+$primary: $water;
+$navbar-bg: #ffffff;
+$navbar-fg: $ink;
+$navbar-hl: $water;
+$font-family-sans-serif: "Atkinson Hyperlegible Next", "Segoe UI", sans-serif;
+$headings-font-weight: 700;
+$headings-color: $water-deep;
+$font-size-root: 18px;
+$h1-font-size: 2.1rem;
+$h2-font-size: 1.45rem;
+$h3-font-size: 1.12rem;
+$code-block-bg: $mist;
+$code-color: $water-deep;
+
+/*-- scss:rules --*/
+
+.navbar { border-bottom: 1px solid #cfdcdf; }
+.navbar-brand { font-weight: 700; }
+h2 { border-bottom: 0; margin-top: 2.4rem; }
+main p, main li { max-width: 68ch; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid $water-deep;
+  outline-offset: 2px;
+}
+
+.status {
+  background: lighten($board, 38%);
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 1.5rem;
+  p { margin: 0; }
+}
+
+.downloads p { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.downloads a {
+  background: $water;
+  color: #ffffff;
+  padding: 0.4rem 0.9rem;
+  border-radius: 3px;
+  text-decoration: none;
+  &:hover { background: $water-deep; }
+}
+
+// Prompts and instructions are prose to copy, so set them as prose.
+div.sourceCode, pre.markdown { border-radius: 3px; }
+pre.markdown code, pre.markdown {
+  font-family: $font-family-sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: $ink;
+  span { color: inherit; font-weight: inherit; }
+}
+pre.instructions { max-height: 26rem; overflow-y: auto; }
+
+blockquote { color: $ink; border-left-color: $water; }
+
+// Home page
+body:has(.gauge) #title-block-header .description { display: none; } // the lede says it
+.lede p { font-size: 1.25rem; max-width: 52ch; }
+.gauge {
+  position: relative;
+  margin: 2.5rem 0;
+  padding-left: 4.5rem;
+  h2 { margin-top: 0; }
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 2.6rem;
+    background:
+      repeating-linear-gradient(to bottom, $ink 0 0.55rem, transparent 0.55rem 1.1rem) right / 55% 100% no-repeat,
+      linear-gradient($ink, $ink) left / 0.3rem 100% no-repeat,
+      $board;
+  }
+}
+.jobs dl { margin: 0; }
+.jobs dt { font-weight: 700; font-size: 1.35rem; line-height: 1.25; margin-top: 1.3rem; }
+.jobs dd { margin: 0.2rem 0 0; }
+.jobs dd p { margin: 0; }
+@media (max-width: 600px) {
+  .gauge { padding-left: 2.4rem; }
+  .gauge::before { width: 1.4rem; }
+}

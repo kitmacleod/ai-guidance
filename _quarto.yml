@@ -1,0 +1,55 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: python3 scripts/build_downloads.py
+  render:
+    - "*.qmd"
+    - "guides/*/index.qmd"
+  resources:
+    - downloads/
+    - fonts/
+
+website:
+  title: "AI guidance"
+  description: "Short, practical guides for using AI on environmental evidence, policy, data and reports."
+  site-url: https://kitmacleod.github.io/ai-guidance
+  repo-url: https://github.com/kitmacleod/ai-guidance
+  repo-actions: [edit, issue]
+  open-graph: true
+  llms-txt: true
+  search:
+    location: navbar
+    type: textbox
+  navbar:
+    background: light
+    left:
+      - text: Guides
+        menu:
+          - guides/edit-a-report/index.qmd
+          - guides/review-evidence/index.qmd
+          - guides/policy-question/index.qmd
+          - guides/assess-ai-tool/index.qmd
+          - guides/check-analysis/index.qmd
+          - guides/design-data-system/index.qmd
+          - guides/share-experience/index.qmd
+      - text: Set up
+        href: setup.qmd
+      - text: Data checks
+        href: data-checks.qmd
+      - text: Changes
+        href: changes.qmd
+      - text: About
+        href: about.qmd
+  page-footer:
+    left: "By Kit Macleod. Free to reuse with credit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    right: "[View on GitHub](https://github.com/kitmacleod/ai-guidance)"
+
+lang: en-GB
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    css: fonts/fonts.css
+    toc: true
+    toc-title: On this page
+    code-copy: true
+    code-overflow: wrap

@@ -1,0 +1,74 @@
+---
+title: "Review evidence on an environmental question"
+description: "Review environmental evidence with AI, from a quick look to a formal review, and show what was really read."
+skill-description: "Review environmental evidence from papers, data, models, maps and local knowledge, and record what was actually read. Use when someone asks what is known, compares sources, or wants a report or AI answer checked."
+guide-version: "0.1.0"
+---
+
+::: {.status}
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+:::
+
+AI can write a confident summary of papers it has barely seen. This guide makes it show what it read, tie each claim to a source, and match the effort to what is at stake.
+
+## Is this the right guide?
+
+**Use it to:**
+
+- get a quick view of what is known and what is missing
+- run a structured review with a record of sources and claims
+- check the claims in a report or an AI answer
+
+**Use something else to:**
+
+- weigh policy options: [Analyse a policy question](../policy-question/index.qmd)
+- replace a formal systematic review
+
+## Set it up
+
+1. Copy the instructions below, or download them.
+2. Paste them into the instructions box of a Copilot notebook, a Copilot agent or another AI project. [Where to find it](../../setup.qmd).
+3. For a standard or high-stakes review, add the method, vocabulary and templates too.
+
+::: {.downloads}
+[Word](../../downloads/review-evidence.docx) [Plain text](../../downloads/review-evidence.txt) [Skill package (.zip)](../../downloads/review-evidence.zip)
+:::
+
+Method: [Word](../../downloads/method.docx). Vocabulary: [Word](../../downloads/vocabulary.docx). [Data checks](../../data-checks.qmd): [Word](../../downloads/environmental-data-checks.docx). The spreadsheet templates are in the skill package.
+
+````{.markdown .instructions}
+{{< include instructions.md >}}
+````
+
+## Prompts to try
+
+### Take a quick look
+
+```{.markdown}
+Take a quick look at the evidence on this question: [question]. Place: [place]. I need it for: [use]. Tell me what is probably known, how strong the evidence is, what is missing, and what I should read first.
+```
+
+### Start a standard review
+
+```{.markdown}
+Start a standard evidence review on: [question]. Place and period: [details]. It will be used for: [use]. Agree the scope with me, then give me the source register before you write any findings.
+```
+
+### Check a report or AI answer
+
+```{.markdown}
+Check the main claims in this document. Open each cited source where you can. For each claim, say whether the source supports it, and list the sources you could not open.
+
+[attach the document]
+```
+
+## What you still need to check
+
+- Open the sources behind the main conclusions yourself. Do they exist, and do they say this?
+- Did the AI read the full paper, or only the abstract?
+- Is important evidence missing because it is behind a paywall, unpublished or not digital?
+- For high-stakes work, who has approved the method and the conclusions?
+
+## Changes
+
+{{< include CHANGELOG.md >}}

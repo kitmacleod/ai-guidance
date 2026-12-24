@@ -1,0 +1,74 @@
+---
+title: "Check a data analysis"
+description: "Use AI to plan, run or check analysis of environmental data without missing the problems that matter."
+skill-description: "Plan, run or review analysis of environmental data, with checks for provisional values, dependence and validation. Use when someone asks for data analysis, modelling, or a review of a notebook or method."
+guide-version: "0.1.0"
+---
+
+::: {.status}
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+:::
+
+Modern AI models already know statistics and code. What they miss is how your data were made. This guide points them at that.
+
+## Is this the right guide?
+
+**Use it to:**
+
+- plan an analysis or model
+- review a notebook, script or method
+- find out why a result looks odd
+
+**Use something else to:**
+
+- design a database, pipeline or API: [Design or review a data system](../design-data-system/index.qmd)
+- review published studies: [Review evidence](../review-evidence/index.qmd)
+
+## Set it up
+
+1. Copy the instructions below, or download them.
+2. Paste them into the instructions box of a Copilot notebook, a Copilot agent or another AI project. [Where to find it](../../setup.qmd).
+3. Add the data checks page, and a short note on where your data come from.
+
+::: {.downloads}
+[Word](../../downloads/check-analysis.docx) [Plain text](../../downloads/check-analysis.txt) [Skill package (.zip)](../../downloads/check-analysis.zip)
+:::
+
+Data checks: [read them](../../data-checks.qmd) or [Word](../../downloads/environmental-data-checks.docx)
+
+````{.markdown .instructions}
+{{< include instructions.md >}}
+````
+
+## Prompts to try
+
+### Plan an analysis
+
+```{.markdown}
+I need to decide [decision]. I have [data], collected by [method] from [place and period]. Suggest the simplest analysis that would answer this, and tell me what in the data could mislead us.
+```
+
+### Review an analysis
+
+```{.markdown}
+Review this analysis. List only the problems that could change the conclusion, most serious first, with how to check each one.
+
+[attach the notebook, script or method]
+```
+
+### Investigate an odd result
+
+```{.markdown}
+This result surprised me: [result]. List the likely causes in the data, the code and the method, and the quickest test for each. Start with the most likely.
+```
+
+## What you still need to check
+
+- Was the code really run, on the right version of the data?
+- Do the row counts, units and dates look right to you?
+- Were any values dropped or filled without you being told?
+- Would the conclusion hold at a site or in a year the model has not seen?
+
+## Changes
+
+{{< include CHANGELOG.md >}}
