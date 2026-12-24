@@ -23,6 +23,7 @@ New to this? Read [how to set up a guide](setup.qmd).
 - `guides/<name>/files/`: templates and extra references.
 - `guides/<name>/CHANGELOG.md`: what changed and why.
 - `shared/`: rules and checks used by several guides.
+- `shared/analytics.html`: visitor statistics (GoatCounter).
 - `scripts/build_downloads.py`: makes the Word, text and skill downloads, and stops the build if a guide passes 8,000 characters or its ground rules drift from the shared copy.
 
 ## Change a guide

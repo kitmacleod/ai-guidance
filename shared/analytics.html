@@ -1,0 +1,30 @@
+<script>
+// Visitor statistics (GoatCounter). See "Visitor statistics" on the About page.
+window.goatcounter = {
+  // Count /page/ and /page/index.html as the same page.
+  path: function (p) { return p.replace(/index\.html$/, ""); }
+};
+
+// Count which instructions and prompts people copy, and which files they download.
+document.addEventListener("click", function (event) {
+  if (!event.target.closest || !window.goatcounter.count) return;
+  var guide = (location.pathname.match(/guides\/([^/]+)/) || [])[1] || "site";
+  var copy = event.target.closest(".code-copy-button");
+  var file = event.target.closest('a[href*="downloads/"]');
+  var name;
+  if (copy) {
+    var block = copy.closest(".code-copy-outer-scaffold") || copy.parentElement;
+    var section = copy.closest("section");
+    var heading = section && section.querySelector("h2, h3");
+    name = "copy/" + guide + "/" +
+      (block.querySelector("pre.instructions") ? "instructions" : heading ? heading.textContent.trim() : "text");
+  } else if (file) {
+    name = "download/" + file.getAttribute("href").split("/").pop();
+  } else {
+    return;
+  }
+  window.goatcounter.count({ path: name, title: name, event: true });
+}, true);
+</script>
+<script data-goatcounter="https://ai-guidance.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>

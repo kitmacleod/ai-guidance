@@ -42,6 +42,7 @@ website:
         href: about.qmd
   page-footer:
     left: "By Kit Macleod. Free to reuse with credit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    center: "[Visitor statistics](/about.qmd#visitor-statistics)"
     right: "[View on GitHub](https://github.com/kitmacleod/ai-guidance)"
 
 lang: en-GB
@@ -49,6 +50,7 @@ format:
   html:
     theme: [cosmo, theme.scss]
     css: fonts/fonts.css
+    include-in-header: shared/analytics.html
     toc: true
     toc-title: On this page
     code-copy: true

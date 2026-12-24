@@ -25,6 +25,41 @@ Nothing yet. The plan is to try each guide on three real tasks and compare a pla
 
 [Open an issue on GitHub](https://github.com/kitmacleod/ai-guidance/issues) with the task, the AI tool and model, what you expected and what you got. Please leave out anything confidential.
 
+## Visitor statistics
+
+This site uses [GoatCounter](https://www.goatcounter.com) to count visits, so I can see which guides are useful and improve them. It records page views, copies and downloads, the page you came from, and your browser, system, language, screen width and rough location.
+
+It sets no cookies and does not store your IP address. To avoid counting one person twice, it keeps the IP address and browser details in memory for up to eight hours. GoatCounter explains this in its [privacy policy](https://www.goatcounter.com/help/privacy).
+
+```{=html}
+<p><button type="button" id="stats-choice" class="btn btn-primary">Don't count my visits</button>
+<span id="stats-status" role="status"></span></p>
+<script>
+(function () {
+  var button = document.getElementById("stats-choice");
+  var status = document.getElementById("stats-status");
+  // GoatCounter's own script checks this setting before it counts anything.
+  function off() { return localStorage.getItem("skipgc") === "t"; }
+  function show() {
+    button.textContent = off() ? "Count my visits" : "Don't count my visits";
+    status.textContent = off() ? "Your visits are not being counted in this browser." : "";
+  }
+  try {
+    show();
+    button.addEventListener("click", function () {
+      if (off()) localStorage.removeItem("skipgc"); else localStorage.setItem("skipgc", "t");
+      show();
+    });
+  } catch (error) {
+    button.hidden = true;
+    status.textContent = "Your browser blocks saved settings, so this choice can't be stored.";
+  }
+})();
+</script>
+```
+
+Your choice is saved in this browser only.
+
 ## Reuse
 
 You can copy, change and share the guides, including at work and for commercial use, if you give credit. They use the [Creative Commons Attribution 4.0 licence](https://creativecommons.org/licenses/by/4.0/). A credit can be as short as "Adapted from AI guidance by Kit Macleod, CC BY 4.0", with a link.
