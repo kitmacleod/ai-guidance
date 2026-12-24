@@ -1,6 +1,6 @@
 ---
 title: "Get better work from AI on evidence, policy and data"
-pagetitle: "AI guidance for evidence, policy and data"
+pagetitle: "Short guides for evidence, policy and data work"
 description: "Seven short guides for using Copilot, Claude or ChatGPT on environmental evidence, policy, data and reports. Copy, paste and go."
 toc: false
 page-layout: full
