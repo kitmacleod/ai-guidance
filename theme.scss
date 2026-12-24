@@ -60,7 +60,32 @@ pre.markdown code, pre.markdown {
   span { color: inherit; font-weight: inherit; }
 }
 pre.markdown { padding-right: 2.6rem !important; } // keep text clear of the copy button
-pre.instructions { max-height: 26rem; overflow-y: auto; }
+// Long instructions scroll inside their box. The bar is drawn here because macOS and
+// others hide the standard one until you scroll, which makes the text look cut off.
+pre.instructions {
+  max-height: 32rem;
+  overflow-y: scroll !important;
+  // Shadow at the bottom edge while there is more to read, for phones that ignore scroll bar styles.
+  background:
+    linear-gradient(rgba($mist, 0), $mist 70%) bottom / 100% 3rem no-repeat local,
+    linear-gradient(rgba($water-deep, 0), rgba($water-deep, 0.28)) bottom / 100% 1.1rem no-repeat scroll,
+    $mist !important;
+  &::-webkit-scrollbar { width: 14px; }
+  &::-webkit-scrollbar-track { background: #cfdcdf; }
+  &::-webkit-scrollbar-thumb {
+    background: $water;
+    border: 2px solid #cfdcdf;
+    border-radius: 7px;
+  }
+}
+// Keep the copy button clear of the scroll bar.
+.code-copy-outer-scaffold:has(pre.instructions) > .code-copy-button { right: 18px; }
+@supports not selector(::-webkit-scrollbar) {
+  pre.instructions { scrollbar-color: $water #cfdcdf; }
+}
+@media print {
+  pre.instructions { max-height: none; overflow: visible !important; }
+}
 
 blockquote.blockquote, blockquote.blockquote p { color: $ink; }
 blockquote.blockquote { border-left-color: $water; }
