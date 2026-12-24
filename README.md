@@ -21,16 +21,16 @@ New to this? Read [how to set up a guide](setup.qmd).
 - `guides/<name>/instructions.md`: the text to paste.
 - `guides/<name>/index.qmd`: the web page.
 - `guides/<name>/files/`: templates and extra references.
-- `guides/<name>/CHANGELOG.md`: what changed and why.
+- [`CHANGELOG.md`](CHANGELOG.md): the shared history of every guide, back to the first drafts in the original repositories. The website's Changes page shows the same file.
 - `shared/`: rules and checks used by several guides.
 - `shared/analytics.html`: visitor statistics (GoatCounter).
-- `scripts/build_downloads.py`: makes the Word, text and skill downloads, and stops the build if a guide passes 8,000 characters or its ground rules drift from the shared copy.
+- `scripts/build_downloads.py`: makes the Word, text and skill downloads, and stops the build if a guide passes 8,000 characters, its ground rules drift from the shared copy, or its version has no changelog entry.
 
 ## Change a guide
 
 1. Edit `instructions.md`. Before adding a line, ask whether a good model would already do it.
 2. If the change is to the ground rules, edit `shared/ground-rules.md` and copy it into each guide.
-3. Update `guide-version` in `index.qmd` and add an entry to that guide's `CHANGELOG.md`.
+3. Update `guide-version` in `index.qmd` and add an entry at the top of the shared `CHANGELOG.md`, under the date. Start it with `<a id="<name>-<version>"></a>` so the guide's page can link to it, and add the version to the table. The build stops if the entry is missing.
 4. Run `quarto preview` to check the page. You need [Quarto](https://quarto.org) and Python 3.
 
 Versions use `0.x` until a guide has been tested on real work.

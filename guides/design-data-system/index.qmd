@@ -6,7 +6,7 @@ guide-version: "0.1.0"
 ---
 
 ::: {.status}
-Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](../../changes.qmd#design-data-system-{{< meta guide-version >}})
 :::
 
 Environmental data systems often outlive the project that built them. This guide keeps the AI on simple designs, clear ownership and data that still make sense in ten years.
@@ -70,4 +70,4 @@ Draft a dataset agreement for [dataset] using the template. Leave a blank and a 
 
 ## Changes
 
-{{< include CHANGELOG.md >}}
+The [shared changelog](../../changes.qmd#design-data-system-{{< meta guide-version >}}) records what changed in this version, and the [full history](../../changes.qmd#find-a-guide) goes back to the first drafts in November 2026.

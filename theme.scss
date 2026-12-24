@@ -28,6 +28,9 @@ $code-color: $water-deep;
 .navbar-brand { font-weight: 700; }
 h2 { border-bottom: 0; margin-top: 2.4rem; }
 main p, main li { max-width: 68ch; }
+main p, main li { overflow-wrap: anywhere; }
+main li > code, main p > code { white-space: normal; }
+main a[id] { display: block; scroll-margin-top: 5rem; } // changelog links land below the menu bar
 a:focus-visible, button:focus-visible {
   outline: 3px solid $water-deep;
   outline-offset: 2px;

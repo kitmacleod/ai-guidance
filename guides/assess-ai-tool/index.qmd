@@ -6,7 +6,7 @@ guide-version: "0.1.0"
 ---
 
 ::: {.status}
-Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](../../changes.qmd#assess-ai-tool-{{< meta guide-version >}})
 :::
 
 A tool can score well in a test and still lead to worse decisions. This guide separates what was measured from what was promised, and asks what happens when the tool is wrong.
@@ -69,4 +69,4 @@ Plan a small pilot of [tool] for [decision]. Include what we compare it with, wh
 
 ## Changes
 
-{{< include CHANGELOG.md >}}
+The [shared changelog](../../changes.qmd#assess-ai-tool-{{< meta guide-version >}}) records what changed in this version, and the [full history](../../changes.qmd#find-a-guide) goes back to the first drafts in November 2026.

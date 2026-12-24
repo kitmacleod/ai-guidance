@@ -6,7 +6,7 @@ guide-version: "0.1.0"
 ---
 
 ::: {.status}
-Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](../../changes.qmd#edit-a-report-{{< meta guide-version >}})
 :::
 
 You wrote the report and you own the argument. This guide makes the AI act as a senior editor: it finds weak reasoning first, changes as little as it can, and leaves good writing alone.
@@ -100,4 +100,4 @@ This example was written by hand to show the kind of edit to expect. It is not r
 
 ## Changes
 
-{{< include CHANGELOG.md >}}
+The [shared changelog](../../changes.qmd#edit-a-report-{{< meta guide-version >}}) records what changed in this version, and the [full history](../../changes.qmd#find-a-guide) goes back to the first drafts in November 2026.

@@ -6,7 +6,7 @@ guide-version: "0.1.0"
 ---
 
 ::: {.status}
-Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](../../changes.qmd#share-experience-{{< meta guide-version >}})
 :::
 
 Nobody has time to write down everything they know. This guide has the AI interview someone for about eight minutes and write up one useful piece of their experience, for them to correct.
@@ -89,4 +89,4 @@ This example is invented.
 
 ## Changes
 
-{{< include CHANGELOG.md >}}
+The [shared changelog](../../changes.qmd#share-experience-{{< meta guide-version >}}) records what changed in this version, and the [full history](../../changes.qmd#find-a-guide) goes back to the first drafts in November 2026.

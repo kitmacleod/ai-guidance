@@ -6,7 +6,7 @@ guide-version: "0.1.0"
 ---
 
 ::: {.status}
-Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](../../changes.qmd#review-evidence-{{< meta guide-version >}})
 :::
 
 AI can write a confident summary of papers it has barely seen. This guide makes it show what it read, tie each claim to a source, and match the effort to what is at stake.
@@ -71,4 +71,4 @@ Check the main claims in this document. Open each cited source where you can. Fo
 
 ## Changes
 
-{{< include CHANGELOG.md >}}
+The [shared changelog](../../changes.qmd#review-evidence-{{< meta guide-version >}}) records what changed in this version, and the [full history](../../changes.qmd#find-a-guide) goes back to the first drafts in November 2026.

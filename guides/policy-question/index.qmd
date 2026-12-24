@@ -6,7 +6,7 @@ guide-version: "0.1.0"
 ---
 
 ::: {.status}
-Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](#changes)
+Version {{< meta guide-version >}}, December 2026. Not yet tested against a plain prompt. [What changed](../../changes.qmd#policy-question-{{< meta guide-version >}})
 :::
 
 This guide keeps policy analysis honest about jurisdiction, evidence and judgement. It asks the AI to open original sources, look for failures as well as successes, and label recommendations as judgement.
@@ -75,4 +75,4 @@ Find evaluations of [policy or measure] that showed weak, mixed or negative resu
 
 ## Changes
 
-{{< include CHANGELOG.md >}}
+The [shared changelog](../../changes.qmd#policy-question-{{< meta guide-version >}}) records what changed in this version, and the [full history](../../changes.qmd#find-a-guide) goes back to the first drafts in November 2026.

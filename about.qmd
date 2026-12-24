@@ -15,7 +15,7 @@ So each guide keeps only what a good model would not do by itself, and what a pe
 
 ## How they were made
 
-The first versions were written in autumn 2026 with Microsoft 365 Copilot, mostly using GPT 6.2 Sol, and kept in six separate repositories. In December 2026, Claude (Opus 5.6) reviewed them, shortened them and helped build this site. Each guide links to the version it replaces.
+The first versions were written in autumn 2026 with Microsoft 365 Copilot, mostly using GPT 6.2 Sol, and kept in six separate repositories. In December 2026, Claude (Opus 5.6) reviewed them, shortened them and helped build this site. The [changelog](changes.qmd) keeps the full history and links to the originals.
 
 ## What has been tested
 
