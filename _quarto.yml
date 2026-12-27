@@ -43,7 +43,7 @@ website:
   page-footer:
     left: "By Kit Macleod. Free to reuse with credit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
     center: "[Visitor statistics](/about.qmd#visitor-statistics)"
-    right: "[View on GitHub](https://github.com/kitmacleod/ai-guidance)"
+    right: "[Code on GitHub](https://github.com/kitmacleod/ai-guidance)"
 
 lang: en-GB
 format:
